@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MAINTENANCE_PLUS — Examen</title>
+<style>
+:root{color-scheme:dark;--bg:#08182b;--panel:#102739;--line:#2b5874;--text:#eaf8ff;--muted:#bad4e3;--cyan:#6ae6ff;--blue:#124d79;--yellow:#ffdb58;--green:#9dedb1;--red:#ffc2ac;font-family:system-ui,Segoe UI,sans-serif}
+*{box-sizing:border-box}body{margin:0;color:var(--text);background:radial-gradient(ellipse at 50% 0,#154a71 0,var(--bg) 67%);min-height:100vh}
+.wrap{max-width:1280px;margin:auto;padding:14px}.banner{display:block;width:100%;height:auto;border-radius:10px;border:1px solid #3476a5}.box{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:clamp(12px,2.4vw,25px);margin-top:13px;font-size:1rem}
+h1,h2,h3,p{margin:0 0 .72em}h1{font-size:clamp(1.45rem,3vw,2.2rem)}h2{font-size:clamp(1.2rem,2.2vw,1.56rem)}h3{font-size:1.04rem}p,li{line-height:1.48}
+.muted{color:var(--muted);font-size:.94rem}.eyebrow{font-size:.8rem;color:var(--cyan);font-weight:750;letter-spacing:.055em;text-transform:uppercase}
+label{display:block;margin-bottom:5px;font-weight:650}input,select{width:100%;border:1px solid #497693;border-radius:7px;background:#0b1c2a;color:var(--text);padding:10px;font:inherit}
+.fields{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:16px 0}.btn{background:var(--blue);color:#fff;border:1px solid #64b9eb;border-radius:8px;padding:10px 15px;font:inherit;font-weight:650;cursor:pointer;text-align:center}.btn.secondary{background:#1b344c}.btn:disabled{opacity:.55;cursor:not-allowed}
+button:focus-visible,summary:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid var(--yellow);outline-offset:3px}
+button:hover:enabled{filter:brightness(1.18)}.actions{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 0}.actions .next{margin-left:auto}
+.topline{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px;margin-bottom:8px}.number{font-weight:650;color:var(--muted);font-variant-numeric:tabular-nums}
+progress{display:block;width:100%;height:13px;margin:6px 0 10px;accent-color:#36c1f5}.progressline{display:flex;align-items:center;justify-content:space-between;gap:8px;color:var(--muted);font-size:.89rem}
+.sections{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:5px;margin:8px 0 20px}.section{min-width:0;min-height:33px;padding:5px 1px;border-radius:6px;border:1px solid #3c667f;background:#153044;color:var(--muted);font-weight:650;cursor:pointer}.section[aria-current="true"]{border:2px solid #5aeaff;color:#fff;background:#1a5072}
+.qgrid{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);align-items:start;gap:14px}.qimg{width:100%;height:auto;max-height:300px;object-fit:contain;display:block;border-radius:9px;border:1px solid #386382;background:#0b1c2a}
+.choices{display:grid;gap:8px}.choice{text-align:left;padding:10px 12px;border:1px solid #3e6e90;border-radius:8px;background:#142f46;color:#fff;font:inherit;line-height:1.36;cursor:pointer}.choice[aria-pressed="true"]{border-color:var(--cyan);box-shadow:inset 0 0 0 1px var(--cyan);background:#11465d}.choice span{font-weight:750;color:var(--cyan);margin-right:.45em}.qstatus{min-height:1.35em;margin-top:8px;margin-bottom:0}
+.scoregrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:12px 0}.scorecard{display:flex;align-items:center;justify-content:space-between;gap:8px;border:1px solid var(--line);border-radius:8px;padding:8px 11px;background:#152f46}.scorecard strong{white-space:nowrap;color:var(--cyan)}
+details{border:1px solid var(--line);border-radius:8px;padding:10px 12px;margin:8px 0}summary{cursor:pointer;font-weight:700}li{margin:10px 0}.wrong{color:var(--red)}.correct{color:var(--green)}.answer{margin:3px 0}
+.note{font-size:clamp(1.65rem,5vw,3rem);font-weight:800;color:var(--yellow)}footer{color:var(--muted);font-size:.85rem;padding:10px 2px}
+@media(max-width:680px){.wrap{padding:7px}.fields,.qgrid,.scoregrid{grid-template-columns:1fr}.qimg{width:auto;max-width:100%;max-height:180px;margin:auto}.qstatus{margin-top:2px}.sections{grid-template-columns:repeat(5,minmax(0,1fr));margin-bottom:13px}.topline{align-items:flex-start}}
+@media print{:root{color-scheme:light}body,.box,.scorecard{color:#111;background:#fff}.wrap{max-width:none;padding:0}.box,.scorecard{border-color:#999}.banner{max-height:30mm;object-fit:contain}.actions,details,footer,.no-print{display:none!important}.note,.muted,.scorecard strong,.eyebrow{color:#111}}
+</style></head>
+<body><div class="wrap"><img class="banner" src="images/bandeau.webp" alt="Examen du guide de la maintenance" width="2163" height="467">
+<main class="box" id="main"></main>
+<footer>© MAINTENANCE_PLUS 2026 · Évaluation de connaissances · Note enregistrée dans l’appli</footer></div>
+<script src="../../config.js"></script><script src="evaluation.js"></script></body></html>
